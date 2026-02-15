@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+output.txt
+*.png
+correlation_matrix.png
+feature_importance.png
+*_confusion_matrix.png
+
+# Documentation files (keep only README.md)
+CHANGES_SUMMARY.md
+MODEL_OPTIMIZATIONS.md
+PARAMETER_CHANGES.md
+PROJECT_SUMMARY.md
+QUICK_START.md
+UPDATE_SUMMARY.md
+DATASET_DOWNLOAD.md
+
+# Test files
+test_tuning.py
+tuned_parameters.json
